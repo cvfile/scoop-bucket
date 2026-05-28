@@ -1,19 +1,19 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cvfile/cv/releases/download/v0.1.0/cv_0.1.0_windows_x86_64.zip",
+            "url": "https://github.com/cvfile/cv/releases/download/v0.2.0/cv_0.2.0_windows_x86_64.zip",
             "bin": [
                 "cv.exe"
             ],
-            "hash": "ee9652b1c571686549ceb30a22695c02322b583191e464dc7588914fa1dd40a8"
+            "hash": "cd4ad88c90700c497ebbb241f9872579cab459a0aeb363ef17e20c9eaae11597"
         },
         "arm64": {
-            "url": "https://github.com/cvfile/cv/releases/download/v0.1.0/cv_0.1.0_windows_arm64.zip",
+            "url": "https://github.com/cvfile/cv/releases/download/v0.2.0/cv_0.2.0_windows_arm64.zip",
             "bin": [
                 "cv.exe"
             ],
-            "hash": "220f31c6a4758321166aa7e932b7b4a67d7a22bed52b26f9bf619e4320674dfa"
+            "hash": "8b8fbb59d7cc42f8b7c700b9bca1d3c877f7a558e8550dba7e6deca2e4770f85"
         }
     },
     "homepage": "https://cvfile.org",
